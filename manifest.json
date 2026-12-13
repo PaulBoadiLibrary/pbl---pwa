@@ -1,0 +1,15 @@
+{
+  "name": "Paul Boadi Library",
+  "short_name": "PBL",
+  "start_url": "https://www.paulboadi.com/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#000000",
+  "icons": [
+    {
+      "src": "https://PaulBoadiLibrary.github.io/pbl-pwa/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
