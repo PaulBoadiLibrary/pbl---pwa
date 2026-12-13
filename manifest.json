@@ -1,7 +1,8 @@
 {
   "name": "Paul Boadi Library",
   "short_name": "PBL",
-  "start_url": "https://www.paulboadi.com/",
+  "start_url": "https://www.paulboadilibrary.com/",
+  "scope": "https://www.paulboadilibrary.com/",
   "display": "standalone",
   "background_color": "#ffffff",
   "theme_color": "#000000",
