@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Paul Boadi Library</title>
+<link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#000000">
+<link rel="icon" href="icon-192.png">
+<style>
+body{font-family:Arial,sans-serif;text-align:center;padding:40px 20px;margin:0}
+img{width:140px;border-radius:20px}
+a.btn{display:inline-block;background:#000;color:#fff;padding:14px 28px;border-radius:10px;text-decoration:none;font-weight:bold;margin-top:20px}
+</style>
+</head>
+<body>
+<img src="icon-512.png" alt="PBL">
+<h1>Paul Boadi Library</h1>
+<p>Welcome to PBL. Tap below to visit the library.</p>
+<a class="btn" href="https://www.paulboadilibrary.com">Visit Library Website</a>
+<p style="margin-top:30px;color:#555">You can also install this app: Chrome menu ⋮ > Install app</p>
+<script>
+if('serviceWorker' in navigator){navigator.serviceWorker.register('sw.js')}
+</script>
+</body>
+</html>
